@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO App</title>
+    <style>
+
+        .container {
+            width: 80%;
+            margin: auto;
+            background-color:black;
+            height: 100vh;
+            color: whitesmoke;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .container input{
+            padding: 8px;
+            width: 240px;
+            border: none;
+            border-top-left-radius: 8px;
+            border-bottom-left-radius: 8px;
+
+        }
+         #addtaskbutton {
+            padding: 8px;
+            border: none;
+            border-top-right-radius: 8px;
+            border-bottom-right-radius: 8px;
+            background-color: #28a745;
+            color: whitesmoke;
+            cursor: pointer;
+        }
+
+        #addtaskbutton:hover {
+            background-color: #218838;
+        }
+        #todo-list{
+            padding: 10px;
+            list-style-type: none;
+
+        }
+        #todo-list li {
+            padding: 5px;
+            margin-bottom: 5px;
+            background-color: rgb(84,83,83);
+            display: flex;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+        #todo-list li button {
+            background-color: #dc3545;
+            color: whitesmoke;
+            border: none;
+            padding: 5px;
+            cursor: pointer;
+
+        }
+        .completed span {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>TO DO App</h2>
+        <div>
+            <input type="text" name="task" id="taskinput" placeholder="Add a new task today" />
+            <button id="addtaskbutton">Add Task</button>
+        </div>
+        <ul id="todo-list">
+
+        </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
