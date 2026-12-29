@@ -239,3 +239,4 @@ document.addEventListener("DOMContentLoaded", () => {
         return `Dear Instructor,\n\nPlease find my ${assignment} submission for ${course}.\n\nProject: Taskly - A polished To-Do application\n\nThe application allows users to add, edit, complete, filter, and delete tasks. It includes task counts, local storage persistence, a responsive interface, and a clear-completed action.\n\nStudent: ${studentName}\n\nThank you.\n\nRegards,\n${studentName}`;
     }
 });
+
